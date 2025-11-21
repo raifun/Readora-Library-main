@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+}
+.login-side {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 0;
+  margin: 0;
+}
+.login-body {
+  height: 100vh;
+  font-weight: 700;
+  width: 50%;
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.label-container {
+  width: 100%;
+  display: flex;
+  justify-content: left;
+  align-items: left;
+  margin-left: 43%;
+}
+.login-label{
+  width: 60%;
+  color: #00509D;
+  font-weight: 700;
+  text-align: left;
+  letter-spacing: 1px;
+  font-size: 2.2rem;
+}
+
+.login-form {
+  width: 60%;
+  background-color: #fff;
+  position: relative;
+  z-index: 1;
+  margin-top: 30px;
+}
+
+.login-form input {
+  width: 100%;
+  height: 55px;
+  padding: 12px 25px;
+  margin-bottom: 25px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.login-form input:focus {
+  border-color: #00509D;
+  box-shadow: 0 0 8px rgba(4, 54, 217, 0.3);
+}
+
+.login-form button {
+  width: 100%;
+  height: 50px;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background-color: #00509D;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-form button:hover {
+  background-color: #00509D;
+  transform: translateY(-2px);
+}
+.login-form a {
+  text-decoration: none;
+}
+.forgot-container{
+  display: flex;
+  flex-direction: row;
+}
+.forgot-text{
+  text-align: left;
+  margin-bottom:20px;
+  font-size: 60%;
+  color: #333;
+  margin-left: 8px;
+}
+.click-here-forgot {
+    text-align: left;
+    margin-bottom:20px;
+    font-size: 60%;
+    color: #FFA526;
+    margin-left: 4px;
+}
+
+.login-form button:disabled {
+  background-color: #ccc;
+  color: #666;
+  cursor: not-allowed;
+  transform: none;
+  border: none;
+}
+
+.create-acc-side {
+  height: 100vh;
+  width: 50%;
+  background-color: #108AFF;
+  color:  white;
+  align-items: center;
+  border-top-left-radius: 50px;
+  border-bottom-left-radius: 50px;
+  background-image: url('../../assets/login-owl.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.text-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  gap: 10px;
+  padding: 0 70px;
+}
+.text-content h1 {
+  font-size: 60px;
+  font-weight: bold;
+}
+.text-content p {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+.register-link{
+  width: 250px;
+  height: 40px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: #FFA526;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+.register-link:hover {
+  color: #0b3e6e;
+}

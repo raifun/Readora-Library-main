@@ -1,0 +1,122 @@
+.book-container {
+  background-color: white;
+  padding: 0px 60px 0px 60px;
+}
+
+.book-view {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 60px 0px 40px 0px;
+  border-radius: 20px;
+  justify-content: center;
+  height: auto;
+  width: auto;
+  box-shadow: 0 0 9px 3px rgb(211, 210, 210);
+}
+
+.book-image {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 400px;
+  height: 480px;
+}
+
+.book-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 30px;
+}
+
+.book-info {
+  display: flex;
+  flex-direction: column;
+  width: 450px;
+  align-self:center;
+  gap: 13px;
+  margin: 20px 20px 20px 70px;
+  
+}
+
+.book-info p {
+  color: #333;
+  font-size: 16px;
+  font-family: sans-serif;
+  line-height: 23px;
+  padding-bottom: 5px;
+
+}
+
+.info-label{
+  color: #004aad;
+  font-size: 16px;
+  font-family: sans-serif;
+  line-height: 23px;
+  font-weight: 600;
+}
+
+.book-info p:first-child {
+  font-size: 40px;
+  font-weight: 700;
+  color: #004aad;
+}
+
+.book-info p:nth-child(2) {
+  font-size: 15px;
+  font-weight: 700;
+  color: #8f9194;
+  padding-bottom: 10px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.btn-group button {
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-group button:first-child {
+  background-color: orange;
+}
+
+.btn-group button:first-child:hover {
+  background-color: #a87b27;
+}
+
+.btn-group button:last-child {
+  background-color: red;
+}
+
+.btn-group button:last-child:hover {
+  background-color: #cc0000;
+}
+
+.btn-back{
+  background-color:#31CC1C;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  color: white;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.book-container button:hover {
+  background-color: #268b19;
+}
+
+

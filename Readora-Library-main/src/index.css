@@ -1,0 +1,38 @@
+body{
+  background-color:white;
+}
+
+.app-container {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 100vh;
+}
+
+
+.sidebar {
+  width: 250px; 
+  background-color: #0d47a1;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  position: fixed; 
+  top: 0;
+  left: 0;
+  height: 100vh; 
+  overflow: auto;
+  border-radius: 0px 20px 0px 0px;
+}
+
+.main-content {
+  flex: 1;
+  flex-wrap: wrap;
+  background-color: rgb(255, 255, 255);
+  margin-left: 0;
+  align-content: center;
+}
+
+.sidebar + .main-content {
+  margin-left: 250px;
+}
+

@@ -1,0 +1,63 @@
+.nav-logo{
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 10px;
+}
+
+
+.nav-logo img{
+    width: 50px;
+}
+
+.nav-logo p{
+    font-size: 28px;
+    font-weight: 700;
+    margin: auto;
+}
+
+.nav-link{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.nav-link a{
+    text-decoration: none;
+    color: white;
+    margin: 10px 0px 25px 0px;
+    font-size: 17px;
+    font-family: sans-serif;
+ 
+}
+
+.nav-link i{
+    color: white;
+    font-size: 25px;
+    margin-right: 15px;
+
+}
+
+nav .active{
+    background-color: white;
+    border-radius: 10px;
+    width: auto;
+    padding: 10px 10px;
+    height: auto;
+    color: black;
+    font-weight: 600;
+    margin-left: -10px;
+    margin-bottom: 15px;
+    margin-top: 0px;
+}
+
+nav .active i{
+    color: black;
+}
+
+#owl{
+    width: 200px;
+    position:absolute;
+    bottom: 0px;
+    left: -15px;
+    transform: rotate(0deg);
+}

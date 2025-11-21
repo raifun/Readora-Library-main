@@ -1,0 +1,131 @@
+.create-book-container {
+    background-color: #ffffff;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-self: center;
+}
+
+
+.book-form {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    padding: 50px 60px 30px 60px;
+    border-radius: 20px;
+    justify-content: center;
+    height: auto;
+    width: auto;
+    margin-left: 60px;
+    margin-right: 60px;
+    box-shadow: 0 0 9px 3px rgb(211, 210, 210);
+}
+
+.book-divide {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 40px;
+    justify-content: center;
+
+}
+
+.book-details {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    width: 450px;
+    align-self: center;
+    gap: 10px;
+
+}
+
+
+.book-form label{
+  color: #004aad;
+  font-size: 14px;
+  font-family: sans-serif;
+  font-weight: 500;
+  margin: 0px 0px 5px 15px;
+}
+
+.btn-create button {
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-size:18px;
+    cursor: pointer;
+    font-weight: 500;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn-create {
+  flex-wrap: wrap;
+    display: flex;
+    gap: 15px;
+    margin: 25px 0px 20px 550px;
+}
+.disabled-btn{
+    background-color: rgb(187, 185, 181);
+}
+.btn-create button:first-child {
+    background-color: red;
+}
+
+.btn-create button:first-child:hover {
+    background-color: #cc0000;
+}
+
+.btn-create button:last-child {
+    background-color: orange;
+}
+
+.btn-create button:last-child:hover {
+    background-color: #a87b27;
+}
+
+.book-form input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 5px;
+  border: 1px solid #71b6f7;
+  border-radius: 25px;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: #f1f7fc;
+}
+
+.book-form input:focus {
+  border-color: #0460d9;
+  box-shadow: 0 0 10px rgba(11, 44, 155, 0.3);
+}
+
+.book-form textarea {
+  width: 100%;
+  height: 120px;
+  padding: 12px 15px;
+  margin-bottom: 5px;
+  border: 1px solid #71b6f7;
+  border-radius: 25px;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: #f1f7fc;
+
+}
+
+.book-form select {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 5px;
+  border: 1px solid #71b6f7;
+  border-radius: 25px;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: #f1f7fc;
+}
+
+.book-form select:focus {
+  border-color: #0460d9;
+  box-shadow: 0 0 8px rgba(68, 98, 199, 0.3);
+}

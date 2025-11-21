@@ -1,0 +1,151 @@
+.update-book-container {
+    background-color: #ffffff;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-self: center;
+}
+
+
+.update-form {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    padding: 50px 60px 30px 60px;
+    border-radius: 20px;
+    justify-content: center;
+    height: auto;
+    width: auto;
+    margin-left: 60px;
+    margin-right: 60px;
+    box-shadow: 0 0 9px 3px rgb(211, 210, 210);
+}
+
+.update-form img{
+    width: 190px;
+    border-radius: 12px;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+.btn-header{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    padding: 0px 60px 0px 60px;
+}
+
+.page-label{
+    position: sticky;
+    margin-top: 30px;
+color: orange;
+}
+
+.update-divide {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 40px;
+    justify-content: center;
+
+}
+
+.update-details {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    width: 450px;
+    align-self: center;
+    gap: 10px;
+}
+
+.update-form label{
+  color: #004aad;
+  font-size: 14px;
+  font-family: sans-serif;
+  font-weight: 500;
+  margin: 0px 0px 5px 15px;
+}
+
+.btn-update button {
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: 500;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn-update {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0px 20px 650px;
+}
+
+
+.disabled-btn{
+    background-color: rgb(187, 185, 181);
+}
+.btn-update button:last-child {
+    background-color: orange;
+}
+
+
+.btn-update button:last-child:hover {
+    background-color: #a87b27;
+}
+
+.btn-update button:first-child {
+    background-color: red;
+}
+
+.btn-update button:first-child:hover {
+    background-color: #cc0000;
+}
+
+.update-form input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 5px;
+  border: 1px solid #71b6f7;
+  border-radius: 25px;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: #f1f7fc;
+}
+
+.update-form textarea {
+  width: 100%;
+  height: 120px;
+  padding: 12px 15px;
+  margin-bottom: 5px;
+  border: 1px solid #71b6f7;
+  border-radius: 25px;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: #f1f7fc;
+
+}
+
+.update-form input:focus {
+  border-color: #0460d9;
+  box-shadow: 0 0 10px rgba(11, 44, 155, 0.3);
+}
+
+.update-form select {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 5px;
+  border: 1px solid #71b6f7;
+  border-radius: 25px;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: #f1f7fc;
+}
+
+.update-form select:focus {
+  border-color: #0460d9;
+  box-shadow: 0 0 8px rgba(68, 98, 199, 0.3);
+}

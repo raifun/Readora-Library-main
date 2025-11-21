@@ -1,0 +1,91 @@
+.about-us {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 50px 60px 30px 60px;
+  border-radius: 20px;
+  justify-content: center;
+  height: auto;
+  width: auto;
+  margin-left: 60px;
+  margin-right: 60px;
+  box-shadow: 0 0 9px 3px rgb(211, 210, 210);
+  overflow: hidden; 
+}
+
+.about-us::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0px;
+  width: 242px; 
+  height: 343px; 
+  background-image: url('../../assets/bg-about-us.png');
+  background-repeat: no-repeat;
+  background-size: contain;
+  transform: rotate(0deg);
+  transform-origin: center;
+  z-index: 0; 
+}
+
+.about-us > * {
+  position: relative;
+  z-index: 1;
+}
+
+
+
+.header-us {
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+}
+
+.header-us h1 {
+    font-size: 50px;
+    margin-top: 20px;
+    color: #0d47a1;
+}
+
+.header-us img {
+    width: 100px;
+}
+
+.about-us p {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+.names {
+    margin-top: 25px;
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.names img {
+    width: 100px;
+    margin-left: 10px;
+}
+
+.names h4 {
+    padding: 10px;
+    text-align: center;
+    font-weight: 100;
+}
+
+.names h5 {
+    padding: 10px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.names span{
+color: #0d47a1;
+font-weight: 700;
+}

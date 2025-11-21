@@ -1,0 +1,60 @@
+.book-list-page {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    padding: 50px;
+}
+.book-list-page h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #FF9500;
+    margin-bottom: 35px;
+}
+.book-list-page button {
+    width: 180px;
+    height: 45px;
+    color: white;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: none;
+    background-color:#00509D;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.book-list-page button i {
+    margin-right: 8px;
+}
+.book-list-page button:hover {
+    background-color: #003f7f;
+    cursor: pointer;
+}
+
+.book-list-container {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    margin-top: 20px;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    padding: 40px;
+}
+
+.recently-added-label {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #00509D;
+    border-left: 8px solid #FFA500; /* Kapal at Kulay */
+    padding-left: 15px;             /* Distance ng text mula sa border */
+    color: #00509D;
+    line-height: 1;                 /* Para hindi sobrang tangkad ng line */
+    display: inline-block;
+    margin-left: 45px;
+}
+.book-list {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 65px;
+}
